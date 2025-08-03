@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>YouTube Live Chat Clone</title>
+</head>
+
+<body>
+    <h1>🎥 YouTube Live Chat (Long Polling Demo)</h1>
+
+    <div id="chat-box"
+        style="border:1px solid #ccc; width:400px; height:300px; overflow-y:auto; padding:10px; margin-bottom:10px;">
+        <p><em>Waiting for messages...</em></p>
+    </div>
+
+    <input type="text" id="username" placeholder="Your name" style="width:100px">
+    <input type="text" id="messageInput" placeholder="Type a message..." style="width:200px">
+    <button onclick="sendMessage()">Send</button>
+
+    <script src="chat.js"></script>
+</body>
+
+</html>
